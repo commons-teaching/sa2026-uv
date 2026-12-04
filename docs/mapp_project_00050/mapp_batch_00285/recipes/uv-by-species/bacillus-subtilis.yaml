@@ -1,0 +1,24 @@
+kind: comparison
+study_hash: fb83b961116c9b872b0e9db6623e6760ac3485e083704570c9cb479d233c257e
+presentation:
+  description: Bacillus subtilis UV vs no UV
+seed: 1
+sample_plan:
+  group_column: filename
+  groups:
+    - {source: 20261104_CVOL_CHP14_UV_1.mzML, target: UV}
+    - {source: 20261104_CVOL_CHP14_UV_2.mzML, target: UV}
+    - {source: 20261104_CVOL_CHP14_UV_3.mzML, target: UV}
+    - {source: 20261104_CVOL_CHP14_UV_4.mzML, target: UV}
+    - {source: 20261104_CVOL_CHP14_1.mzML, target: no_UV}
+    - {source: 20261104_CVOL_CHP14_2.mzML, target: no_UV}
+    - {source: 20261104_CVOL_CHP14_3.mzML, target: no_UV}
+    - {source: 20261104_CVOL_CHP14_4.mzML, target: no_UV}
+design:
+  group: analysis_group
+  contrasts:
+    - {name: Bacillus_subtilis_UV_vs_no_UV, numerator: UV, denominator: no_UV}
+analyses:
+  differential: {enabled: true}
+  omnibus: {enabled: false}
+  plsda: {enabled: false}

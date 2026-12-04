@@ -1,0 +1,134 @@
+schema_version: 1.0.0
+status: complete
+kind: comparison
+created_at: 2026-12-04 12:35:14 UTC
+dataset_id: mapp_project_00050/mapp_batch_00285
+hashes:
+  dataset_hash: 9f693d9b6c6ef40108889bcdf9b6449fbf9454e1ed567fbd198f80f0a78b6d9d
+  preprocess_hash: 9b0e699e931c707722f1553d3a5dbfa656003f197df477e445bf89ad0675cff8
+  run_hash: 7285b4867e34b9f90002edc6293a922517ac5429073ac8c7ced256df427252bd
+inputs:
+  metadata: db7b7b96ac9aaf6a7aa3aaffeab6670179c9b3b1525ec5bcdccda41f63cae453
+  quantification: 1bae5fa977030fb052a5c561a1960e6b1d7190488089feee82314ea68aa3b8b0
+  annotations:
+    canopus: c66c38afec975179690d4a474a70e7113c454784d6346cfc53a29116d7bcbab4
+    horizontal: 373b7992de54833f4e7f7c675b89965d9e3f2d232ff63e0f9f24094f0de24004
+    met_annot_enhancer: 04af06a180d2908571cb656e543c30cf8a62bd66ccda41e9d644f3f7b8cf41ff
+    structures: 76526ec3ebf80a009d095fea0bc9cb8ecb4c432f56a03f1bab8d8830885c2397
+environment:
+  schema_version: 1.0.0
+  code_sha256:
+    src/biostats/analysis.R: 2cfe6911ba9b2117014e9d0ae8410a931fc81085916a5a63fc2b65abd8726733
+    src/biostats/annotations.R: d5f50520e477ed472d3fa241a61dcbe672539edc841c1bd01ce27dcca4bcf33a
+    src/biostats/config.R: 045c8762b2cd30e514a602d94dd93de62a63004b9447757098fcdcdfd9019fdc
+    src/biostats/dataset.R: edcd6405579a31a07431db8fc78593c8833ecdc9882d32934e02924d26370ce8
+    src/biostats/export.R: 7289910a34945b30d8f68cf39e834c2442d8b628fecea1ba3b6451c0f3eb955a
+    src/biostats/preprocess.R: 2dece1f7d3290f6f3df09ee86871e70ffdee2e0cf4f5591fe8c446ce9028f301
+    src/biostats/runner.R: 50307a671686857424042c3c65734d6ece026709437be7dee0458ccf448cca9c
+    src/biostats/supervised.R: bb9619cffa0f8ad6fb4c9c9c4e3d16114843af7a8a08b9549113a0bcac81a63b
+    src/biostats/utils.R: 2f381bcd8613302ee79ca8f8d0f144ff4fcae6d99aa8704e6e471524a38ad189
+    src/mapp_stats.R: d1dd6b58f2ec13b3743e05cac8ca86993909291214cea78c8f1f262b70f689b5
+  renv_lock_sha256: c36b1dd72c17588f298d01dc6e29441bb3b41483bdca59c66a671602ca8df3bb
+  packages:
+    ropls: 1.44.0
+    yaml: 2.3.12
+    digest: 0.6.39
+    ggplot2: 4.0.3
+    jsonlite: 2.0.0
+  r_version: 4.6.1
+  git_commit: 3934ba50f580b4b8edbc05debd3655341ab6db31
+validation:
+  valid: yes
+  dimensions:
+    samples: 20
+    features: 2687
+  role_counts:
+    sample: 8
+    qc: 5
+    blank: 7
+  group_counts:
+    no_UV: 4
+    UV: 4
+  zero_fraction: 0.3653889
+  missing_fraction: 0.0
+  issues: []
+effective_dataset:
+  annotations:
+    canopus: /home/allardpm/git_repos/mapp-metabolomics-unit/sa2026-uv/docs/mapp_project_00050/mapp_batch_00285/results/sirius/canopus_structure_summary.tsv
+    horizontal: /home/allardpm/git_repos/mapp-metabolomics-unit/sa2026-uv/docs/mapp_project_00050/mapp_batch_00285/results/tmp/mapp_batch_00285_met_annot_unified_horizontal.tsv
+    met_annot_enhancer: /home/allardpm/git_repos/mapp-metabolomics-unit/sa2026-uv/docs/mapp_project_00050/mapp_batch_00285/results/met_annot_enhancer/mapp_batch_00285/mapp_batch_00285_spectral_match_results_repond_flat.tsv
+    structures: /home/allardpm/git_repos/mapp-metabolomics-unit/sa2026-uv/docs/mapp_project_00050/mapp_batch_00285/results/sirius/structure_identifications.tsv
+  batch_dir: /home/allardpm/git_repos/mapp-metabolomics-unit/sa2026-uv/docs/mapp_project_00050/mapp_batch_00285
+  feature_id_column: row ID
+  id: mapp_project_00050/mapp_batch_00285
+  intensity_measure: area
+  metadata: /home/allardpm/git_repos/mapp-metabolomics-unit/sa2026-uv/docs/mapp_project_00050/mapp_batch_00285/metadata/treated/mapp_batch_00285_metadata.tsv
+  metadata_columns:
+    sample_id: injection_order
+  quantification: /home/allardpm/git_repos/mapp-metabolomics-unit/sa2026-uv/docs/mapp_project_00050/mapp_batch_00285/results/mzmine/mapp_batch_00285_iimn_gnps_quant.csv
+effective_recipe:
+  kind: comparison
+  study_hash: fb83b961116c9b872b0e9db6623e6760ac3485e083704570c9cb479d233c257e
+  seed: 1
+  sample_plan:
+    group_column: filename
+    groups:
+    - source: 20261104_CVOL_PID6_UV_1.mzML
+      target: UV
+    - source: 20261104_CVOL_PID6_UV_2.mzML
+      target: UV
+    - source: 20261104_CVOL_PID6_UV_3.mzML
+      target: UV
+    - source: 20261104_CVOL_PID6_UV_4.mzML
+      target: UV
+    - source: 20261104_CVOL_PID6_1.mzML
+      target: no_UV
+    - source: 20261104_CVOL_PID6_2.mzML
+      target: no_UV
+    - source: 20261104_CVOL_PID6_3.mzML
+      target: no_UV
+    - source: 20261104_CVOL_PID6_4.mzML
+      target: no_UV
+  design:
+    group: analysis_group
+    contrasts:
+    - name: Bacillus_cereus_UV_vs_no_UV
+      numerator: UV
+      denominator: no_UV
+  analyses:
+    differential:
+      enabled: yes
+    omnibus:
+      enabled: no
+    plsda:
+      enabled: no
+  roles:
+    column: sample_type
+    levels:
+      sample: sample
+      qc: QC
+      blank: blank
+  preprocessing:
+    blank_filter:
+      enabled: yes
+      minimum_blank_prevalence: 0.5
+      minimum_sample_to_blank_ratio: 5.0
+    missing_values:
+      method: half_minimum
+    normalization:
+      method: pqn
+    qc_rsd_filter:
+      enabled: yes
+      threshold_percent: 30.0
+    scaling:
+      method: pareto
+    transformation:
+      method: log2
+study_hash: fb83b961116c9b872b0e9db6623e6760ac3485e083704570c9cb479d233c257e
+description: Bacillus cereus UV vs no UV
+outputs:
+  objects/comparison_analyses.rds: 256fbab6aa2ee903b2ef084da6d85c80ccfb20b4a61c8c6f75e3df8755318e44
+  plots/volcano_Bacillus_cereus_UV_vs_no_UV.pdf: bff539457c207b9395889711778965af73f1b74fb7f7ec433f68530e23a21cdc
+  plots/volcano_Bacillus_cereus_UV_vs_no_UV.png: 2de335db406ea0bf278dab99f0bf356f24b7f3a992017f4da8bd0a50e7c3e6c6
+  tables/comparison_sample_metadata.tsv: 970489f50be8fbf2f00954724db5c50283a59c955ab6ccc358e6978a9581fb8e
+  tables/differential.tsv: dffafcbc73fbb71edc64f4be866389c9528460d4e16ddf4c09af14f175dcc7dd
