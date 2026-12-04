@@ -242,6 +242,33 @@ find ./results/met_annot_enhancer/0d6fdd7d58594c13a61502805614e5b0 -type l -exec
 ```
 
 
+### Reproduce the five UV analyses with horizontal agreement
+
+Run the horizontal alignment command below with `met-annot-unifier` 0.1.4. The expected SHA-256 for `results/tmp/mapp_batch_00285_met_annot_unified_horizontal.tsv` is `373b7992de54833f4e7f7c675b89965d9e3f2d232ff63e0f9f24094f0de24004`. Each candidate row carries its own `sources_number_IK2D`. Network-only features have an explicit zero.
+
+From the project root, set `VALIDATOR_TOOLBOX` to the checkout at `61fc034bce41dbba67448c8fcb2d1f73c10363fa` and `ANALYSIS_TOOLBOX` to a clean checkout at `3934ba50f580b4b8edbc05debd3655341ab6db31`. Use R 4.6.1 with the packages from the analysis checkout's `biostats/renv.lock` available on its library path. Each invocation checks the selected dataset with the global agreement validator before running the frozen statistical methods. The comparison recipes reference the study produced by those methods. Their `presentation.description` fields supply the species labels in the dashboard.
+
+```bash
+(
+  set -eu -o pipefail
+  batch="$PWD/docs/mapp_project_00050/mapp_batch_00285"
+  study="$batch/recipes/batch-study-686d5178d5e5"
+  pooled="$batch/recipes/biological-comparison-c29486e796c6"
+  rscript=$(rig run -r 4.6.1 -e 'cat(file.path(R.home("bin"), "Rscript"))')
+  printf '%s  %s\n' 373b7992de54833f4e7f7c675b89965d9e3f2d232ff63e0f9f24094f0de24004 "$batch/results/tmp/mapp_batch_00285_met_annot_unified_horizontal.tsv" | sha256sum -c -
+  run_checked() {
+    "$rscript" --vanilla "$VALIDATOR_TOOLBOX/biostats/run.R" validate --dataset "$1" --recipe "$study/recipe.yaml" &&
+      "$rscript" --vanilla "$ANALYSIS_TOOLBOX/biostats/run.R" run --dataset "$1" --recipe "$2"
+  }
+  run_checked "$study/dataset.yaml" "$study/recipe.yaml"
+  run_checked "$pooled/dataset.yaml" "$pooled/recipe.yaml"
+  for species_recipe in "$batch"/recipes/uv-by-species/*.yaml; do
+    run_checked "$pooled/dataset.yaml" "$species_recipe"
+  done
+  sed -i 's|https://mapp-metabolomics-unit.github.io/sa2026-uv/|https://commons-teaching.github.io/sa2026-uv/|g' "$batch/results/stats/README.md"
+)
+```
+
 ### Run biostat_toolbox
 
 #### Params user
