@@ -1,0 +1,37 @@
+{
+  "analyses": {
+    "differential": {
+      "enabled": true
+    },
+    "omnibus": {
+      "enabled": true
+    },
+    "plsda": {
+      "components": 3,
+      "enabled": true,
+      "folds": 3,
+      "permutations": 99,
+      "repeats": 5
+    }
+  },
+  "design": {
+    "contrasts": "all",
+    "group": "analysis_group"
+  },
+  "kind": "comparison",
+  "sample_plan": {
+    "group_column": "ATTRIBUTE_UV",
+    "groups": [
+      {
+        "source": "no",
+        "target": "no"
+      },
+      {
+        "source": "yes",
+        "target": "yes"
+      }
+    ]
+  },
+  "seed": 1,
+  "study_hash": "6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c"
+}

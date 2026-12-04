@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "hash": "bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+      "kind": "comparison",
+      "study_hash": "6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c",
+      "hashes": {
+        "dataset_hash": "acd099a92396f584785c211cd6854a9e00d761cee9451d8eae650649d04a7e8c",
+        "preprocess_hash": "d6a093d061f52b928767c8c6f04bc6fdccbadafc14632bdf07a9e264756fba2c",
+        "run_hash": "bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393"
+      },
+      "dataset_id": "mapp_project_00050/mapp_batch_00285",
+      "created_at": "2026-11-18 15:06:03 UTC",
+      "description": "analysis_group: no, yes (26 samples); all contrasts; omnibus, differential, PLS-DA",
+      "recipe_sha256": "2842a6f7862daa7b169bb279a036e075146502235734a0765b3252f7e851fdd1",
+      "schema_version": "1.0.0",
+      "outputs": {
+        "objects/analyses.rds": "c2d893c6a6c9568cecb1e8ff4d8bc5fc680614fe040bfae7c9e37fa3de05dab7",
+        "objects/dataset.rds": "d1ff8d74207290c276520b887f6ce5cbabb718c2145d8ea81dd5f60e7eb408ca",
+        "objects/processed.rds": "112821fc6ca11615133b46e5a7c11d1f948dba5e8c3cfc0fd140aa6866eade61",
+        "plots/pca.pdf": "fd2018bdb41698ac9b66bd2018fc4df91036580b731feec66e9d249d56dba445",
+        "plots/pca.png": "993a75c908869f8c2dde4a23dab150cdc82c72d4492c974ab9d96a9d5634bc4c",
+        "plots/pcoa.pdf": "603d19bc688672af67d260ced74537484d3b7898171de204be8b49ed0e0035a9",
+        "plots/pcoa.png": "304bd625ec9c91206e7468cf5a108aa5f7b15583d17f5fbbc130c1fe36ee956c",
+        "tables/annotation_candidates.tsv": "fdefec179b9081f212d803fe35fce17c35355b9575b0553f4de5d655806d2b5e",
+        "tables/blank_filter.tsv": "37b7ba1197dfc8a01e9592fbed8f5039505144507b936c2d6c23769c4a8bc33b",
+        "tables/matrix_blank_filtered.tsv": "ee4748e24b23c94603d459ab40bbd4eea150e2d806d4dc82acdedee790483e99",
+        "tables/matrix_imputed.tsv": "99557b150c15ebc6102efc214410df22da9074fe52c29a6db2046bb54dc817bf",
+        "tables/matrix_normalized.tsv": "8accf84ce2ddcaf716a14aaedb976881e5f7528cbb2af75c8512553910e61e60",
+        "tables/matrix_raw.tsv": "53e7e6b1b321202ac0475482bc6e485d70eb22a0395d02b341771bf2eae69693",
+        "tables/matrix_scaled.tsv": "c97329910a6e050aff005faf127d49f66e34683f6a2da5a6f88b54adb296f593",
+        "tables/matrix_transformed.tsv": "4a87a6cad86d50796c440d5c0ef99ff2495d1870a3f26e1991b8fea3c5dd70a2",
+        "tables/pca_loadings.tsv": "69220a963bcd3025e093a91626cac7fecd7d4aa88219a04b7084510fc68e94d1",
+        "tables/pca_scores.tsv": "ca247dcc8cb8d95b033f224e1908bad22dc7bd6c7cef3837438cc3a18185458f",
+        "tables/pca_variance.tsv": "80b5bcb3c134010ec30d370876cf7cd271c067c02a17555d0007616d7a85d108",
+        "tables/pcoa_scores.tsv": "b9bac0b6996057f9944e343fcc35de8deb84f558ec0a1d7f7ceab313087a79d2",
+        "tables/pcoa_variance.tsv": "52332d91b04c7eb37a673c554151b5b297f327266cea38b2038096d9b2d7e50a",
+        "tables/qc_rsd.tsv": "cf1a912536dadfa3f444df27726c8290707f1cd9852b6218656c30dcc622dae8",
+        "tables/sample_metadata.tsv": "848d08f6ed7a718819ce0a425447c4192e76f916a6198563aa237b263d3ec49d",
+        "tables/variable_metadata_input.tsv": "ae6971e098d42035664f1573830d61102afc4ce31f63984325c8cc7c80f3db2a",
+        "tables/variable_metadata.tsv": "be2a24df4ab4fe724069c3ca27322f674d457ca25255e189389df801dd6b6fda",
+        "objects/comparison_analyses.rds": "26644b69aab0991ff0c3ed3d09fd85d7d6f4d681d5555f2ca32df9fd03a04973",
+        "plots/volcano_yes_vs_no.pdf": "966f7f2b53f075a198e8828cb75d9d9ddf118616c989eea4e27887083f7e3e8c",
+        "plots/volcano_yes_vs_no.png": "a7e76433b14c4d95e574c485a7ad7a62db187f83bd08fc07840c4bbe72feaced",
+        "tables/comparison_sample_metadata.tsv": "b7dc7986b1e1aacb7858acac7b6e3abdec464b51d9f35e080f2c57eb5ccd7b78",
+        "tables/differential.tsv": "8d4f418200ffb9f944a845b42e7d58e5fba3c99875d58895b116459482fb178d",
+        "tables/omnibus.tsv": "f3f03113966d2e45c0c4d9b40615489261a3d9b6973e3351e0a2a3433bd25595",
+        "tables/plsda_fold_predictions.tsv": "ad101aaef5fa2fd196d68746a58f4ac96495299732660b8b2d7cd2f0f94810a0",
+        "tables/plsda_loadings.tsv": "d9ef97abe9f5d01bc3b6d92407a3512a65935b2952940b4f2a0821bb39817d0d",
+        "tables/plsda_permutations.tsv": "c77de8243e63dd8e352af3eac58dc334890dec17da7dd510631ccd2aa9a11d6d",
+        "tables/plsda_scores.tsv": "d4975a4bb7fa9cf6188ae30476f31405938cda5212287adbdcab17e941bd9a1e",
+        "tables/plsda_status.tsv": "8a0520976a3e1b2da04ca959e114b3dd3a7a33dfb0ad3c24c902e63486b90d99",
+        "tables/plsda_summary.tsv": "54784ab7dbc88e954e15a9cd9338cb5e7a03a1edc28ec82c8ac881f2876d1d2f",
+        "tables/plsda_vip.tsv": "f9d86c9845ec092fb2f977103f6d97aaae329be7261835f2ecca680371edb502"
+      },
+      "design_group": "analysis_group",
+      "intensity_measure": "area",
+      "transformation": "log2",
+      "preprocessing_filters": {
+        "blank_filter": {
+          "enabled": true,
+          "minimum_blank_prevalence": 0.5,
+          "minimum_sample_to_blank_ratio": 5
+        },
+        "qc_rsd_filter": {
+          "enabled": true,
+          "threshold_percent": 30
+        },
+        "missing_values": {
+          "method": "half_minimum"
+        },
+        "normalization": {
+          "method": "pqn"
+        }
+      },
+      "sources": {
+        "objects/comparison_analyses.rds": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "plots/volcano_yes_vs_no.pdf": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "plots/volcano_yes_vs_no.png": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/comparison_sample_metadata.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/differential.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/omnibus.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/plsda_fold_predictions.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/plsda_loadings.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/plsda_permutations.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/plsda_scores.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/plsda_status.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/plsda_summary.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393",
+        "tables/plsda_vip.tsv": "comparisons/6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c/bbae3ed08de1efab212962bb946984407b3213135012b5f87522dcc4639ea393"
+      },
+      "changes_vs_previous_dataset_run": "recipe.analyses.differential; recipe.analyses.omnibus; recipe.analyses.pca; recipe.analyses.pcoa; recipe.analyses.plsda; recipe.design.contrasts; recipe.design.group; recipe.kind; recipe.sample_plan; recipe.study_hash"
+    },
+    {
+      "hash": "6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c",
+      "kind": "study",
+      "study_hash": "6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c",
+      "hashes": {
+        "dataset_hash": "acd099a92396f584785c211cd6854a9e00d761cee9451d8eae650649d04a7e8c",
+        "preprocess_hash": "d6a093d061f52b928767c8c6f04bc6fdccbadafc14632bdf07a9e264756fba2c",
+        "run_hash": "6ffc5694047292e9b3955c2ed266eebc07f4c5544345b12157b8d566f3d95e4c"
+      },
+      "dataset_id": "mapp_project_00050/mapp_batch_00285",
+      "created_at": "2026-11-18 14:39:33 UTC",
+      "description": "Shared study (26 biological samples); sample_type display groups",
+      "recipe_sha256": "be5b9ead731d24ca20ef7ea372aba8c2cc5771d605ecca5ad4756d7ed7579bb7",
+      "schema_version": "1.0.0",
+      "outputs": {
+        "objects/analyses.rds": "c2d893c6a6c9568cecb1e8ff4d8bc5fc680614fe040bfae7c9e37fa3de05dab7",
+        "objects/dataset.rds": "d1ff8d74207290c276520b887f6ce5cbabb718c2145d8ea81dd5f60e7eb408ca",
+        "objects/processed.rds": "112821fc6ca11615133b46e5a7c11d1f948dba5e8c3cfc0fd140aa6866eade61",
+        "plots/pca.pdf": "fd2018bdb41698ac9b66bd2018fc4df91036580b731feec66e9d249d56dba445",
+        "plots/pca.png": "993a75c908869f8c2dde4a23dab150cdc82c72d4492c974ab9d96a9d5634bc4c",
+        "plots/pcoa.pdf": "603d19bc688672af67d260ced74537484d3b7898171de204be8b49ed0e0035a9",
+        "plots/pcoa.png": "304bd625ec9c91206e7468cf5a108aa5f7b15583d17f5fbbc130c1fe36ee956c",
+        "tables/annotation_candidates.tsv": "fdefec179b9081f212d803fe35fce17c35355b9575b0553f4de5d655806d2b5e",
+        "tables/blank_filter.tsv": "37b7ba1197dfc8a01e9592fbed8f5039505144507b936c2d6c23769c4a8bc33b",
+        "tables/matrix_blank_filtered.tsv": "ee4748e24b23c94603d459ab40bbd4eea150e2d806d4dc82acdedee790483e99",
+        "tables/matrix_imputed.tsv": "99557b150c15ebc6102efc214410df22da9074fe52c29a6db2046bb54dc817bf",
+        "tables/matrix_normalized.tsv": "8accf84ce2ddcaf716a14aaedb976881e5f7528cbb2af75c8512553910e61e60",
+        "tables/matrix_raw.tsv": "53e7e6b1b321202ac0475482bc6e485d70eb22a0395d02b341771bf2eae69693",
+        "tables/matrix_scaled.tsv": "c97329910a6e050aff005faf127d49f66e34683f6a2da5a6f88b54adb296f593",
+        "tables/matrix_transformed.tsv": "4a87a6cad86d50796c440d5c0ef99ff2495d1870a3f26e1991b8fea3c5dd70a2",
+        "tables/pca_loadings.tsv": "69220a963bcd3025e093a91626cac7fecd7d4aa88219a04b7084510fc68e94d1",
+        "tables/pca_scores.tsv": "ca247dcc8cb8d95b033f224e1908bad22dc7bd6c7cef3837438cc3a18185458f",
+        "tables/pca_variance.tsv": "80b5bcb3c134010ec30d370876cf7cd271c067c02a17555d0007616d7a85d108",
+        "tables/pcoa_scores.tsv": "b9bac0b6996057f9944e343fcc35de8deb84f558ec0a1d7f7ceab313087a79d2",
+        "tables/pcoa_variance.tsv": "52332d91b04c7eb37a673c554151b5b297f327266cea38b2038096d9b2d7e50a",
+        "tables/qc_rsd.tsv": "cf1a912536dadfa3f444df27726c8290707f1cd9852b6218656c30dcc622dae8",
+        "tables/sample_metadata.tsv": "848d08f6ed7a718819ce0a425447c4192e76f916a6198563aa237b263d3ec49d",
+        "tables/variable_metadata_input.tsv": "ae6971e098d42035664f1573830d61102afc4ce31f63984325c8cc7c80f3db2a",
+        "tables/variable_metadata.tsv": "be2a24df4ab4fe724069c3ca27322f674d457ca25255e189389df801dd6b6fda"
+      },
+      "design_group": "sample_type",
+      "intensity_measure": "area",
+      "transformation": "log2",
+      "preprocessing_filters": {
+        "blank_filter": {
+          "enabled": true,
+          "minimum_blank_prevalence": 0.5,
+          "minimum_sample_to_blank_ratio": 5
+        },
+        "qc_rsd_filter": {
+          "enabled": true,
+          "threshold_percent": 30
+        },
+        "missing_values": {
+          "method": "half_minimum"
+        },
+        "normalization": {
+          "method": "pqn"
+        }
+      },
+      "changes_vs_previous_dataset_run": "First published run for dataset"
+    }
+  ]
+}

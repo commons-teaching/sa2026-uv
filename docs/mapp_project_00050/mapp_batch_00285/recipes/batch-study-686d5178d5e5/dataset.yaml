@@ -1,0 +1,16 @@
+{
+  "annotations": {
+    "canopus": "results/sirius/canopus_structure_summary.tsv",
+    "met_annot_enhancer": "results/met_annot_enhancer/mapp_batch_00285/mapp_batch_00285_spectral_match_results_repond_flat.tsv",
+    "structures": "results/sirius/structure_identifications.tsv"
+  },
+  "batch_dir": "../..",
+  "feature_id_column": "row ID",
+  "id": "mapp_project_00050/mapp_batch_00285",
+  "intensity_measure": "area",
+  "metadata": "metadata/treated/mapp_batch_00285_metadata.tsv",
+  "metadata_columns": {
+    "sample_id": "injection_order"
+  },
+  "quantification": "results/mzmine/mapp_batch_00285_iimn_gnps_quant.csv"
+}
